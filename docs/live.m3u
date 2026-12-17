@@ -1,129 +1,107 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视",CCTV-1 $[1080p|122ms|11.2M|94分]
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视",CCTV-1 $[1080p|70ms|22.0M|95分]
 http://173.208.234.146/live/cctv1.m3u8
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视",CCTV-1 $[1080p|121ms|11.0M|94分]
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视",CCTV-1 $[1080p|67ms|21.5M|94分]
 http://192.151.150.154/live/cctv1hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视",CCTV-1 $[1080p|182ms|11.0M|94分]
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视",CCTV-1 $[1080p|110ms|21.5M|94分]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
-#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://epg.112114.xyz/logo/CCTV10.png" group-title="央视",CCTV-10 $[1080p|2148ms|0.9M|53分]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" group-title="央视",CCTV-11 $[1080p|469ms|1.5M|75分]
+#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" group-title="央视",CCTV-11 $[1080p|508ms|1.4M|75分]
 http://122.136.195.178:8085/hls/11/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png" group-title="央视",CCTV-12 $[1080p|119ms|11.3M|90分]
+#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png" group-title="央视",CCTV-12 $[1080p|75ms|18.2M|91分]
 http://192.151.150.154/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://tb.zbds.top/logo/CCTV12.png" group-title="央视",CCTV-12 $[1080p|570ms|0.3M|68分]
-http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png" group-title="央视",CCTV-13 $[1080p|180ms|11.0M|93分]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png" group-title="央视",CCTV-13 $[1080p|450ms|1.5M|76分]
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png" group-title="央视",CCTV-13 $[1080p|480ms|1.3M|75分]
 http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="央视",CCTV-2 $[1080p|120ms|11.0M|94分]
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="央视",CCTV-2 $[1080p|66ms|20.4M|94分]
 http://107.150.60.122/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="央视",CCTV-2 $[1080p|450ms|1.5M|76分]
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="央视",CCTV-2 $[1080p|494ms|1.4M|75分]
 http://221.7.175.154:8445/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="央视",CCTV-2 $[1080p|486ms|1.5M|73分]
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="央视",CCTV-2 $[1080p|516ms|1.4M|73分]
 http://122.136.195.178:8085/hls/2/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="央视",CCTV-3 $[1080p|450ms|1.6M|76分]
-http://153.0.171.163:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="央视",CCTV-3 $[1080p|446ms|1.6M|76分]
-http://221.7.175.154:8445/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="央视",CCTV-4 $[1080p|432ms|1.6M|74分]
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="央视",CCTV-3 $[1080p|65ms|21.3M|93分]
+http://107.150.60.122/live/cctv3hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="央视",CCTV-4 $[1080p|485ms|0.8M|72分]
 http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="央视",CCTV-5 $[1080p|1769ms|1.0M|50分]
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="央视",CCTV-4 $[1080p|1722ms|0.5M|49分]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="央视",CCTV-4 $[1080p|1968ms|0.4M|44分]
+http://45.192.97.170:8880/play/265870.m3u8
+#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="央视",CCTV-5 $[1080p|1908ms|0.5M|48分]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="央视",CCTV-6 $[1080p|179ms|11.3M|94分]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="央视",CCTV-6 $[1080p|448ms|1.5M|76分]
-http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="央视",CCTV-7 $[1080p|119ms|10.7M|95分]
+#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="央视",CCTV-5 $[1080p|1350ms|0.8M|46分]
+http://120.40.39.246:352/newlive/live/hls/6/live.m3u8
+#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="央视",CCTV-6 $[1080p|520ms|0.8M|72分]
+http://58.54.146.106:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="央视",CCTV-7 $[1080p|1051ms|17.5M|73分]
 http://107.150.60.122/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="央视",CCTV-7 $[1080p|531ms|1.2M|70分]
+#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="央视",CCTV-7 $[1080p|1618ms|1.2M|50分]
 http://183.223.157.33:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="央视",CCTV-7 $[1080p|880ms|1.0M|67分]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="央视",CCTV-8 $[1080p|118ms|11.2M|94分]
+#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="央视",CCTV-7 $[1080p|1618ms|1.3M|49分]
+http://45.192.97.170:8880/play/265873.m3u8
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="央视",CCTV-8 $[1080p|77ms|21.9M|95分]
 http://107.150.60.122/live/cctv8hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="央视",CCTV-8 $[1080p|119ms|11.4M|93分]
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="央视",CCTV-8 $[1080p|69ms|21.1M|94分]
 http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="央视",CCTV-8 $[1080p|432ms|1.6M|76分]
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="央视",CCTV-8 $[1080p|480ms|1.1M|75分]
 http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://epg.112114.xyz/logo/CCTV9.png" group-title="央视",CCTV-9 $[1080p|1075ms|0.9M|70分]
+#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" group-title="央视",CCTV-9 $[1080p|114ms|18.4M|93分]
+http://173.208.234.146/live/cctv9.m3u8
+#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://epg.112114.xyz/logo/CCTV9.png" group-title="央视",CCTV-9 $[1080p|1095ms|1.2M|68分]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-#EXTINF:-1 tvg-id="CATCHPLAY电影台" tvg-name="CATCHPLAY电影台" tvg-logo="https://epg.112114.xyz/logo/CATCHPLAY%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="港澳台",CATCHPLAY电影台 $[1080p|204ms|17.1M|92分]
+#EXTINF:-1 tvg-id="CATCHPLAY电影台" tvg-name="CATCHPLAY电影台" tvg-logo="https://epg.112114.xyz/logo/CATCHPLAY%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="港澳台",CATCHPLAY电影台 $[1080p|336ms|10.8M|88分]
 http://167.88.62.43:64003/0.ts
-#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-name="CGNTV Chinese" group-title="港澳台",CGNTV Chinese $[1080p|344ms|14.8M|93分]
+#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-name="CGNTV Chinese" group-title="港澳台",CGNTV Chinese $[1080p|481ms|28.9M|88分]
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 tvg-id="HOY 76" tvg-name="HOY 76" tvg-logo="https://epg.112114.xyz/logo/HOY%2076.png" group-title="港澳台",HOY 76 $[1080p|2001ms|2.4M|51分]
-https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
-#EXTINF:-1 tvg-id="HOY 77" tvg-name="HOY 77" tvg-logo="https://epg.112114.xyz/logo/HOY%2077.png" group-title="港澳台",HOY 77 $[1080p|1216ms|2.6M|66分]
+#EXTINF:-1 tvg-id="HOY 77" tvg-name="HOY 77" tvg-logo="https://epg.112114.xyz/logo/HOY%2077.png" group-title="港澳台",HOY 77 $[1080p|2277ms|2.2M|51分]
 https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
-#EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78" tvg-logo="https://epg.112114.xyz/logo/HOY%2078.png" group-title="港澳台",HOY 78 $[1080p|1391ms|0.7M|61分]
-https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
-#EXTINF:-1 tvg-id="NOW财经" tvg-name="NOW财经" tvg-logo="https://epg.112114.xyz/logo/NOW%E8%B4%A2%E7%BB%8F.png" group-title="港澳台",NOW财经 $[1080p|1361ms|0.9M|56分]
-https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
-#EXTINF:-1 tvg-id="POPC" tvg-name="POPC" tvg-logo="https://epg.112114.xyz/logo/POPC.png" group-title="港澳台",POPC $[1080p|1827ms|2.0M|49分]
-https://hrtv.118138.xyz/hr/UE9QQw.m3u8
-#EXTINF:-1 tvg-id="TVB J2" tvg-name="TVB J2" tvg-logo="https://epg.112114.xyz/logo/TVB%20J2.png" group-title="港澳台",TVB J2 $[1080p|1455ms|1.7M|52分]
-https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
-#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://epg.112114.xyz/logo/TVB%20Plus.png" group-title="港澳台",TVB Plus $[1080p|151ms|17.8M|94分]
-http://167.88.62.43:64012/0.ts
-#EXTINF:-1 tvg-id="TVB 华语剧" tvg-name="TVB 华语剧" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8D%8E%E8%AF%AD%E5%89%A7.png" group-title="港澳台",TVB 华语剧 $[1080p|1084ms|1.9M|60分]
-https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
-#EXTINF:-1 tvg-id="TVB 粤语片" tvg-name="TVB 粤语片" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E7%B2%A4%E8%AF%AD%E7%89%87.png" group-title="港澳台",TVB 粤语片 $[1080p|1653ms|2.3M|48分]
+#EXTINF:-1 tvg-id="NOW新闻" tvg-name="NOW新闻" tvg-logo="https://epg.112114.xyz/logo/NOW%E6%96%B0%E9%97%BB.png" group-title="港澳台",NOW新闻 $[1080p|1454ms|1.8M|58分]
+https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="RTHK 32" tvg-name="RTHK 32" tvg-logo="https://epg.112114.xyz/logo/RTHK%2032.png" group-title="港澳台",RTHK 32 $[1080p|2673ms|0.4M|49分]
+https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
+#EXTINF:-1 tvg-id="TVB 粤语片" tvg-name="TVB 粤语片" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E7%B2%A4%E8%AF%AD%E7%89%87.png" group-title="港澳台",TVB 粤语片 $[1080p|1181ms|1.0M|63分]
 https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
-#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://epg.112114.xyz/logo/TVBS.png" group-title="港澳台",TVBS $[1080p|1296ms|0.6M|58分]
-https://hrtv.118138.xyz/hr/VFZCUw.m3u8
-#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS Asia" group-title="港澳台",TVBS Asia $[1080p|362ms|8.7M|84分]
+#EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://epg.112114.xyz/logo/TVB1.png" group-title="港澳台",TVB1 $[1080p|728ms|1.3M|60分]
+https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS Asia" group-title="港澳台",TVBS Asia $[1080p|89ms|6.1M|90分]
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://epg.112114.xyz/logo/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="港澳台",TVBS亚洲 $[1080p|1195ms|1.3M|62分]
-https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8
-#EXTINF:-1 tvg-id="TVBS新闻" tvg-name="TVBS新闻" tvg-logo="https://epg.112114.xyz/logo/TVBS%E6%96%B0%E9%97%BB.png" group-title="港澳台",TVBS新闻 $[1080p|1464ms|1.1M|61分]
+#EXTINF:-1 tvg-id="TVBS新闻" tvg-name="TVBS新闻" tvg-logo="https://epg.112114.xyz/logo/TVBS%E6%96%B0%E9%97%BB.png" group-title="港澳台",TVBS新闻 $[1080p|698ms|2.9M|73分]
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
-#EXTINF:-1 tvg-id="TVB亚洲剧集" tvg-name="TVB亚洲剧集" tvg-logo="https://epg.112114.xyz/logo/TVB%E4%BA%9A%E6%B4%B2%E5%89%A7%E9%9B%86.png" group-title="港澳台",TVB亚洲剧集 $[1080p|851ms|2.0M|65分]
-https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
-#EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="TVB娱乐新闻" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB.png" group-title="港澳台",TVB娱乐新闻 $[1080p|1737ms|2.1M|50分]
+#EXTINF:-1 tvg-id="TVB剧集台" tvg-name="TVB剧集台" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%89%A7%E9%9B%86%E5%8F%B0.png" group-title="港澳台",TVB剧集台 $[1080p|1453ms|0.8M|44分]
+https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
+#EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="TVB娱乐新闻" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB.png" group-title="港澳台",TVB娱乐新闻 $[1080p|1433ms|1.0M|51分]
 https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="TVB戏曲" tvg-name="TVB戏曲" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%88%8F%E6%9B%B2.png" group-title="港澳台",TVB戏曲 $[1080p|722ms|2.1M|67分]
-https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
-#EXTINF:-1 tvg-id="TVB新闻台" tvg-name="TVB新闻台" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="港澳台",TVB新闻台 $[1080p|1486ms|2.0M|51分]
-https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
-#EXTINF:-1 tvg-id="TVB经典台" tvg-name="TVB经典台" tvg-logo="https://epg.112114.xyz/logo/TVB%E7%BB%8F%E5%85%B8%E5%8F%B0.png" group-title="港澳台",TVB经典台 $[1080p|872ms|1.7M|68分]
-https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
-#EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://epg.112114.xyz/logo/VIUTV.png" group-title="港澳台",VIUTV $[1080p|1456ms|2.4M|51分]
+#EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://epg.112114.xyz/logo/VIUTV.png" group-title="港澳台",VIUTV $[1080p|1089ms|1.6M|59分]
 https://hrtv.118138.xyz/hr/VklVVFY.m3u8
-#EXTINF:-1 tvg-id="中国电影" tvg-name="中国电影" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1.png" group-title="港澳台",中国电影 $[1080p|941ms|1.8M|55分]
+#EXTINF:-1 tvg-id="三立台湾" tvg-name="三立台湾" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE.png" group-title="港澳台",三立台湾 $[1080p|1276ms|1.2M|64分]
+https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
+#EXTINF:-1 tvg-id="东森洋片" tvg-name="东森洋片" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87.png" group-title="港澳台",东森洋片 $[1080p|1364ms|1.4M|63分]
+https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E7%94%B5%E5%BD%B1.png" group-title="港澳台",东森电影 $[1080p|896ms|1.5M|59分]
+https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+#EXTINF:-1 tvg-id="中国电影" tvg-name="中国电影" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1.png" group-title="港澳台",中国电影 $[1080p|2095ms|1.9M|45分]
 https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
-#EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻 $[1080p|1503ms|1.9M|64分]
+#EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻 $[1080p|1938ms|2.5M|54分]
 https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="中视箐采" tvg-name="中视箐采" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E7%AE%90%E9%87%87.png" group-title="港澳台",中视箐采 $[1080p|213ms|16.2M|92分]
+#EXTINF:-1 tvg-id="中天综合" tvg-name="中天综合" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88.png" group-title="港澳台",中天综合 $[1080p|975ms|1.4M|54分]
+https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8
+#EXTINF:-1 tvg-id="中视箐采" tvg-name="中视箐采" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E7%AE%90%E9%87%87.png" group-title="港澳台",中视箐采 $[1080p|214ms|19.4M|94分]
 http://167.88.62.43:64009/0.ts
-#EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="港澳台",中视经典 $[1080p|153ms|17.6M|94分]
+#EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="港澳台",中视经典 $[1080p|223ms|12.5M|93分]
 http://167.88.62.43:64008/0.ts
-#EXTINF:-1 tvg-id="动物星球" tvg-name="动物星球" tvg-logo="https://epg.112114.xyz/logo/%E5%8A%A8%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="港澳台",动物星球 $[1080p|2583ms|1.7M|43分]
-https://hrtv.118138.xyz/hr/5Yqo54mp5pif55CD.m3u8
-#EXTINF:-1 tvg-id="华视新闻" tvg-name="华视新闻" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="港澳台",华视新闻 $[1080p|822ms|1.7M|65分]
-https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="卫视动作" tvg-name="卫视动作" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%AB%E8%A7%86%E5%8A%A8%E4%BD%9C.png" group-title="港澳台",卫视动作 $[1080p|1036ms|2.3M|64分]
-https://hrtv.118138.xyz/hr/5Y2r6KeG5Yqo5L2c.m3u8
-#EXTINF:-1 tvg-id="寰宇新闻台湾" tvg-name="寰宇新闻台湾" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB%E5%8F%B0%E6%B9%BE.png" group-title="港澳台",寰宇新闻台湾 $[1080p|1031ms|1.6M|56分]
-https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
-#EXTINF:-1 tvg-id="年代新闻" tvg-name="年代新闻" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B4%E4%BB%A3%E6%96%B0%E9%97%BB.png" group-title="港澳台",年代新闻 $[1080p|935ms|1.1M|67分]
-https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://epg.112114.xyz/logo/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="港澳台",明珠台 $[1080p|831ms|5.1M|77分]
-https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
-#EXTINF:-1 tvg-id="民视" tvg-name="民视" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86.png" group-title="港澳台",民视 $[1080p|2299ms|1.2M|41分]
+#EXTINF:-1 tvg-id="八大戏剧" tvg-name="八大戏剧" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7.png" group-title="港澳台",八大戏剧 $[1080p|760ms|1.6M|66分]
+https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
+#EXTINF:-1 tvg-id="八大第一台" tvg-name="八大第一台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png" group-title="港澳台",八大第一台 $[1080p|862ms|1.5M|58分]
+https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
+#EXTINF:-1 tvg-id="华视" tvg-name="华视" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8E%E8%A7%86.png" group-title="港澳台",华视 $[1080p|2050ms|1.7M|45分]
+https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
+#EXTINF:-1 tvg-id="天映电影" tvg-name="天映电影" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%98%A0%E7%94%B5%E5%BD%B1.png" group-title="港澳台",天映电影 $[1080p|1181ms|1.5M|68分]
+https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
+#EXTINF:-1 tvg-id="民视" tvg-name="民视" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86.png" group-title="港澳台",民视 $[1080p|2656ms|1.7M|40分]
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
-#EXTINF:-1 tvg-id="民视综艺" tvg-name="民视综艺" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E7%BB%BC%E8%89%BA.png" group-title="港澳台",民视综艺 $[1080p|843ms|1.6M|67分]
-https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
-#EXTINF:-1 tvg-id="美食星球" tvg-name="美食星球" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png" group-title="港澳台",美食星球 $[1080p|148ms|16.7M|94分]
+#EXTINF:-1 tvg-id="纬来电影" tvg-name="纬来电影" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1.png" group-title="港澳台",纬来电影 $[1080p|1016ms|1.8M|55分]
+https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+#EXTINF:-1 tvg-id="美食星球" tvg-name="美食星球" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png" group-title="港澳台",美食星球 $[1080p|197ms|13.9M|94分]
 http://167.88.62.43:64017/0.ts
-#EXTINF:-1 tvg-id="靖天电影" tvg-name="靖天电影" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1.png" group-title="港澳台",靖天电影 $[1080p|1004ms|1.2M|61分]
-https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
-#EXTINF:-1 tvg-id="靖洋戏剧" tvg-name="靖洋戏剧" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7.png" group-title="港澳台",靖洋戏剧 $[1080p|1521ms|1.5M|47分]
-https://hrtv.118138.xyz/hr/6Z2W5rSL5oiP5Ymn.m3u8
-#EXTINF:-1 tvg-id="非凡新闻" tvg-name="非凡新闻" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png" group-title="港澳台",非凡新闻 $[1080p|154ms|17.2M|94分]
+#EXTINF:-1 tvg-id="非凡新闻" tvg-name="非凡新闻" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png" group-title="港澳台",非凡新闻 $[1080p|132ms|14.0M|94分]
 http://167.88.62.43:64018/0.ts
-#EXTINF:-1 tvg-id="黄金翡翠台" tvg-name="黄金翡翠台" tvg-logo="https://epg.112114.xyz/logo/%E9%BB%84%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港澳台",黄金翡翠台 $[1080p|1116ms|1.6M|62分]
+#EXTINF:-1 tvg-id="黄金翡翠台" tvg-name="黄金翡翠台" tvg-logo="https://epg.112114.xyz/logo/%E9%BB%84%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港澳台",黄金翡翠台 $[1080p|3188ms|1.8M|40分]
 https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
-#EXTINF:-1 tvg-id="龙华 iE" tvg-name="龙华 iE" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%20iE.png" group-title="港澳台",龙华 iE $[1080p|1302ms|1.2M|48分]
-https://hrtv.118138.xyz/hr/6b6Z5Y2OIGlF.m3u8

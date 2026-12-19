@@ -1,63 +1,103 @@
 央视,#genre#
 CCTV-1,http://173.208.234.146/live/cctv1.m3u8
-CCTV-1,http://107.150.60.122/live/cctv1hd.m3u8
+CCTV-1,http://114.241.110.52:85/tsfile/live/1/1001_1.m3u8?key=txiptv
 CCTV-1,http://122.136.195.178:8085/hls/1/index.m3u8
+CCTV-10,http://173.208.234.146/live/cctv10.m3u8
 CCTV-10,http://192.151.150.154/live/cctv10hd.m3u8
-CCTV-10,http://122.136.195.178:8085/hls/10/index.m3u8
 CCTV-10,http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-11,http://173.208.234.146/live/cctv11.m3u8
+CCTV-11,http://114.241.110.52:85/tsfile/live/11/1011_1.m3u8?key=txiptv
 CCTV-11,http://122.136.195.178:8085/hls/11/index.m3u8
 CCTV-12,http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+CCTV-12,http://114.241.110.52:85/tsfile/live/12/1012_1.m3u8?key=txiptv
 CCTV-12,http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+CCTV-13,http://8.138.7.223/so/tool/live/20261201111447_00012.m3u8
+CCTV-13,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 CCTV-2,http://221.7.175.154:8445/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-3,http://153.0.171.163:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-3,http://221.13.234.184:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-2,http://114.241.110.52:85/tsfile/live/2/1002_1.m3u8?key=txiptv
+CCTV-2,http://122.136.195.178:8085/hls/2/index.m3u8
+CCTV-3,http://114.241.110.52:85/tsfile/live/3/1003_1.m3u8?key=txiptv
+CCTV-3,http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8
 CCTV-4,http://173.208.234.146/live/cctv4.m3u8
-CCTV-4,http://59.39.89.130:60901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-4,http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 CCTV-5,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-CCTV-5,http://107.150.60.122/live/cctv5hd.m3u8
 CCTV-5,http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-6,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
 CCTV-6,http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-6,http://122.136.195.178:8085/hls/6/index.m3u8
 CCTV-7,http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-7,http://122.136.195.178:8085/hls/7/index.m3u8
-CCTV-8,http://107.150.60.122/live/cctv8hd.m3u8
+CCTV-7,http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8
 CCTV-8,http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
 CCTV-9,http://173.208.234.146/live/cctv9.m3u8
-CCTV-9,http://221.13.234.184:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 港澳台,#genre#
+Astro AEC,http://ktpremium.world:2095/live/80996723/20332/25968.ts
 Astro AOD,http://ktpremium.world:2095/live/80996723/20332/912839.ts
+Astro欢喜台,http://ktpremium.world:2095/live/80996723/20332/25973.ts
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 CGNTV Chinese,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+CHANNEL 5,http://ktpremium.world:2095/live/80996723/20332/25833.ts
 CHANNEL 8,http://ktpremium.world:2095/live/80996723/20332/25834.ts
+CHANNEL U,http://ktpremium.world:2095/live/80996723/20332/25835.ts
+CNA,http://ktpremium.world:2095/live/80996723/20332/25837.ts
+EYE-旅游,http://ktpremium.world:2095/live/80996723/20332/1003303.ts
+HOY 76,http://ktpremium.world:2095/live/80996723/20332/1029311.ts
+HOY 77,http://ktpremium.world:2095/live/80996723/20332/492391.ts
+HOY 78,http://ktpremium.world:2095/live/80996723/20332/492403.ts
+Now新闻台,http://ktpremium.world:2095/live/80996723/20332/1013765.ts
+Now直播台,http://ktpremium.world:2095/live/80996723/20332/1013763.ts
+Now财经台,http://ktpremium.world:2095/live/80996723/20332/1013766.ts
+TVB Plus,http://167.88.62.43:64012/0.ts
+TVB Plus,http://ktpremium.world:2095/live/80996723/20332/910934.ts
 TVBS Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 TVBS亚洲,http://ktpremium.world:2095/live/80996723/20332/25986.ts
+TVBS新闻台,http://ktpremium.world:2095/live/80996723/20332/870536.ts
+TVB娱乐新闻台,http://ktpremium.world:2095/live/80996723/20332/918425.ts
 TVB星河,http://ktpremium.world:2095/live/80996723/20332/25977.ts
+ViuTV,http://ktpremium.world:2095/live/80996723/20332/870528.ts
+ViuTV 6,http://ktpremium.world:2095/live/80996723/20332/877042.ts
+三立iNEWS,http://ktpremium.world:2095/live/80996723/20332/515184.ts
+三立新闻,http://ktpremium.world:2095/live/80996723/20332/515185.ts
+三立综合台,http://ktpremium.world:2095/live/80996723/20332/995282.ts
+东森戏剧台,http://ktpremium.world:2095/live/80996723/20332/1003296.ts
 东森超视34.5,http://ktpremium.world:2095/live/80996723/20332/877045.ts
 中天亚洲台,http://ktpremium.world:2095/live/80996723/20332/25987.ts
 中视,http://ktpremium.world:2095/live/80996723/20332/515019.ts
+中视新闻,http://ktpremium.world:2095/live/80996723/20332/515206.ts
 中视箐采,http://167.88.62.43:64009/0.ts
 中视经典,http://167.88.62.43:64008/0.ts
-凤凰中文,http://ktpremium.world:2095/live/80996723/20332/25984.ts
+八大精采台,http://ktpremium.world:2095/live/80996723/20332/995280.ts
+八大综合台,http://ktpremium.world:2095/live/80996723/20332/995281.ts
+公视戏剧,http://ktpremium.world:2095/live/80996723/20332/515023.ts
+凤凰中文,http://ktpremium.world:2095/live/80996723/20332/492398.ts
+凤凰资讯,http://ktpremium.world:2095/live/80996723/20332/492399.ts
+千禧经典台,http://ktpremium.world:2095/live/80996723/20332/25979.ts
+华视,http://ktpremium.world:2095/live/80996723/20332/515017.ts
+台视,http://ktpremium.world:2095/live/80996723/20332/515021.ts
 台视新闻,http://ktpremium.world:2095/live/80996723/20332/515200.ts
 天映频道,http://ktpremium.world:2095/live/80996723/20332/25981.ts
 客家电视台,http://ktpremium.world:2095/live/80996723/20332/877052.ts
-寰宇新闻台湾台,http://ktpremium.world:2095/live/80996723/20332/1003301.ts
+年代新闻,http://ktpremium.world:2095/live/80996723/20332/877060.ts
 无线千禧经典台,http://ktpremium.world:2095/live/80996723/20332/945569.ts
+无线新闻台,http://ktpremium.world:2095/live/80996723/20332/492389.ts
+无线星河台,http://ktpremium.world:2095/live/80996723/20332/492384.ts
 明珠台,http://ktpremium.world:2095/live/80996723/20332/492386.ts
 民视,http://ktpremium.world:2095/live/80996723/20332/515015.ts
-民视新闻台,http://ktpremium.world:2095/live/80996723/20332/515191.ts
+民视新闻台,http://ktpremium.world:2095/live/80996723/20332/515192.ts
 港台电视31,http://ktpremium.world:2095/live/80996723/20332/492401.ts
 港台电视32,http://ktpremium.world:2095/live/80996723/20332/492402.ts
 爱奇艺,http://ktpremium.world:2095/live/80996723/20332/25961.ts
 纬来体育,http://ktpremium.world:2095/live/80996723/20332/877044.ts
 美食星球,http://167.88.62.43:64017/0.ts
-翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts
+翡翠台,http://ktpremium.world:2095/live/80996723/20332/25972.ts
 采昌影剧,http://ktpremium.world:2095/live/80996723/20332/995284.ts
-靖天国际,http://ktpremium.world:2095/live/80996723/20332/515025.ts
+靖天欢乐,http://ktpremium.world:2095/live/80996723/20332/995286.ts
 非凡新闻,http://167.88.62.43:64018/0.ts
 非凡新闻,http://ktpremium.world:2095/live/80996723/20332/515205.ts
 韩国娱乐台,http://ktpremium.world:2095/live/80996723/20332/948090.ts
+黄金翡翠台,http://ktpremium.world:2095/live/80996723/20332/910935.ts
 龙华偶像,http://ktpremium.world:2095/live/80996723/20332/1029149.ts
+龙华戏剧,http://ktpremium.world:2095/live/80996723/20332/515083.ts
 龙华日韩,http://ktpremium.world:2095/live/80996723/20332/948087.ts
+龙华电影,http://ktpremium.world:2095/live/80996723/20332/918602.ts
+龙华经典,http://ktpremium.world:2095/live/80996723/20332/1029148.ts

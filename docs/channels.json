@@ -1,6 +1,6 @@
 {
   "title": "LiveHD 高清直播订阅",
-  "generated_at": "2026-12-22 08:47:33 CST",
+  "generated_at": "2026-12-22 22:15:43 CST",
   "channels": [
     {
       "name": "CCTV-1",
@@ -9,29 +9,13 @@
         {
           "name": "CCTV-1",
           "group": "央视",
-          "url": "http://122.136.195.178:8085/hls/1/index.m3u8",
-          "score": 75.48,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 487.2,
-          "jitter_ms": 4.2,
-          "speed_mbps": 1.45,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.997,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-1",
-          "group": "央视",
           "url": "http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 74.96,
+          "score": 75.29,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 503.1,
-          "jitter_ms": 17.9,
-          "speed_mbps": 1.44,
+          "latency_ms": 500.1,
+          "jitter_ms": 5.2,
+          "speed_mbps": 1.41,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
@@ -41,16 +25,32 @@
         {
           "name": "CCTV-1",
           "group": "央视",
-          "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
-          "score": 54.75,
+          "url": "http://122.136.195.178:8085/hls/1/index.m3u8",
+          "score": 72.97,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 1715.0,
-          "jitter_ms": 216.1,
-          "speed_mbps": 1.2,
+          "latency_ms": 552.0,
+          "jitter_ms": 4.8,
+          "speed_mbps": 0.63,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.5,
+          "history": 0.998,
+          "codec": "h264",
+          "reasons": []
+        },
+        {
+          "name": "CCTV-1",
+          "group": "央视",
+          "url": "http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8",
+          "score": 70.87,
+          "resolution": "1920x1080",
+          "resolution_source": "ffprobe",
+          "latency_ms": 492.3,
+          "jitter_ms": 8.6,
+          "speed_mbps": 0.89,
+          "success_rate": 1.0,
+          "rounds": "2/2",
+          "history": 0.693,
           "codec": "h264",
           "reasons": []
         }
@@ -63,70 +63,16 @@
         {
           "name": "CCTV-10",
           "group": "央视",
-          "url": "http://114.241.110.52:85/tsfile/live/10/1010_1.m3u8?key=txiptv",
-          "score": 75.91,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 434.7,
-          "jitter_ms": 0.6,
-          "speed_mbps": 1.49,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.98,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-10",
-          "group": "央视",
           "url": "http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 75.5,
+          "score": 75.4,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 491.5,
-          "jitter_ms": 2.6,
-          "speed_mbps": 1.44,
+          "latency_ms": 501.5,
+          "jitter_ms": 0.4,
+          "speed_mbps": 1.4,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "CCTV-11",
-      "group": "央视",
-      "streams": [
-        {
-          "name": "CCTV-11",
-          "group": "央视",
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-          "score": 67.1,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1281.0,
-          "jitter_ms": 32.5,
-          "speed_mbps": 1.18,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.877,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-11",
-          "group": "央视",
-          "url": "http://45.192.97.170:8880/play/265877.m3u8",
-          "score": 66.05,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1261.8,
-          "jitter_ms": 27.6,
-          "speed_mbps": 0.78,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.844,
           "codec": "h264",
           "reasons": []
         }
@@ -139,48 +85,48 @@
         {
           "name": "CCTV-12",
           "group": "央视",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
+          "score": 94.14,
+          "resolution": "1920x1080",
+          "resolution_source": "ffprobe",
+          "latency_ms": 183.0,
+          "jitter_ms": 0.1,
+          "speed_mbps": 9.28,
+          "success_rate": 1.0,
+          "rounds": "2/2",
+          "history": 0.995,
+          "codec": "h264",
+          "reasons": []
+        },
+        {
+          "name": "CCTV-12",
+          "group": "央视",
           "url": "http://192.151.150.154/live/cctv12hd.m3u8",
-          "score": 92.08,
+          "score": 92.85,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 121.9,
-          "jitter_ms": 3.2,
-          "speed_mbps": 10.28,
+          "latency_ms": 128.1,
+          "jitter_ms": 0.6,
+          "speed_mbps": 10.31,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.755,
+          "history": 0.829,
           "codec": "h264",
           "reasons": []
         },
         {
           "name": "CCTV-12",
           "group": "央视",
-          "url": "http://122.136.195.178:8085/hls/12/index.m3u8",
-          "score": 74.79,
+          "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 73.13,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 490.0,
-          "jitter_ms": 12.5,
-          "speed_mbps": 1.43,
+          "latency_ms": 519.0,
+          "jitter_ms": 8.4,
+          "speed_mbps": 0.64,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.959,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-12",
-          "group": "央视",
-          "url": "http://8.138.7.223/so/tool/live/20261201111447_00011.m3u8",
-          "score": 74.64,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 433.1,
-          "jitter_ms": 5.0,
-          "speed_mbps": 1.29,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.916,
+          "history": 1.0,
           "codec": "h264",
           "reasons": []
         }
@@ -193,29 +139,13 @@
         {
           "name": "CCTV-13",
           "group": "央视",
-          "url": "http://192.151.150.154/live/cctv13hd.m3u8",
-          "score": 89.52,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 124.5,
-          "jitter_ms": 3.0,
-          "speed_mbps": 10.52,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.5,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-13",
-          "group": "央视",
           "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
-          "score": 73.87,
+          "score": 59.47,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 492.3,
-          "jitter_ms": 39.5,
-          "speed_mbps": 1.24,
+          "latency_ms": 1063.7,
+          "jitter_ms": 344.8,
+          "speed_mbps": 0.77,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 0.998,
@@ -231,48 +161,32 @@
         {
           "name": "CCTV-2",
           "group": "央视",
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
-          "score": 72.49,
+          "url": "http://45.192.97.170:8880/play/265868.m3u8",
+          "score": 62.47,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 446.1,
-          "jitter_ms": 7.7,
-          "speed_mbps": 1.38,
+          "latency_ms": 1290.4,
+          "jitter_ms": 53.2,
+          "speed_mbps": 0.78,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.695,
+          "history": 0.583,
           "codec": "h264",
           "reasons": []
         },
         {
           "name": "CCTV-2",
           "group": "央视",
-          "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
-          "score": 52.61,
+          "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+          "score": 58.56,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 1731.8,
-          "jitter_ms": 424.6,
-          "speed_mbps": 1.33,
+          "latency_ms": 1161.1,
+          "jitter_ms": 138.2,
+          "speed_mbps": 0.8,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.889,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-2",
-          "group": "央视",
-          "url": "http://218.13.170.98:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 52.31,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 918.5,
-          "jitter_ms": 479.6,
-          "speed_mbps": 1.1,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.5,
+          "history": 0.35,
           "codec": "h264",
           "reasons": []
         }
@@ -285,32 +199,16 @@
         {
           "name": "CCTV-3",
           "group": "央视",
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
-          "score": 74.1,
+          "url": "http://173.208.234.146/live/cctv3.m3u8",
+          "score": 94.39,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 477.5,
-          "jitter_ms": 8.1,
-          "speed_mbps": 1.17,
+          "latency_ms": 130.5,
+          "jitter_ms": 4.3,
+          "speed_mbps": 10.34,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.934,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-3",
-          "group": "央视",
-          "url": "http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8",
-          "score": 73.15,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 436.2,
-          "jitter_ms": 14.2,
-          "speed_mbps": 0.51,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.993,
+          "history": 0.995,
           "codec": "h264",
           "reasons": []
         },
@@ -318,15 +216,31 @@
           "name": "CCTV-3",
           "group": "央视",
           "url": "http://45.192.97.170:8880/play/265869.m3u8",
-          "score": 69.46,
+          "score": 64.2,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 931.5,
-          "jitter_ms": 32.4,
-          "speed_mbps": 1.21,
+          "latency_ms": 1232.2,
+          "jitter_ms": 120.8,
+          "speed_mbps": 0.85,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.856,
+          "history": 0.899,
+          "codec": "h264",
+          "reasons": []
+        },
+        {
+          "name": "CCTV-3",
+          "group": "央视",
+          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
+          "score": 59.88,
+          "resolution": "1920x1080",
+          "resolution_source": "ffprobe",
+          "latency_ms": 871.8,
+          "jitter_ms": 369.2,
+          "speed_mbps": 0.86,
+          "success_rate": 1.0,
+          "rounds": "2/2",
+          "history": 0.954,
           "codec": "h264",
           "reasons": []
         }
@@ -339,48 +253,16 @@
         {
           "name": "CCTV-4",
           "group": "央视",
-          "url": "http://8.138.7.223/so/tool/live/20261201111447_00002.m3u8",
-          "score": 74.1,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 434.5,
-          "jitter_ms": 9.2,
-          "speed_mbps": 1.13,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.916,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-4",
-          "group": "央视",
           "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
-          "score": 73.18,
+          "score": 64.69,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 516.0,
-          "jitter_ms": 60.8,
-          "speed_mbps": 1.28,
+          "latency_ms": 811.1,
+          "jitter_ms": 217.4,
+          "speed_mbps": 0.6,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-4",
-          "group": "央视",
-          "url": "http://45.192.97.170:8880/play/265870.m3u8",
-          "score": 70.29,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 904.1,
-          "jitter_ms": 11.9,
-          "speed_mbps": 1.27,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.844,
           "codec": "h264",
           "reasons": []
         }
@@ -393,16 +275,16 @@
         {
           "name": "CCTV-5",
           "group": "央视",
-          "url": "http://222.223.41.27:8888/hls/5/index.m3u8",
-          "score": 74.27,
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
+          "score": 94.03,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 497.1,
-          "jitter_ms": 19.9,
-          "speed_mbps": 1.21,
+          "latency_ms": 187.5,
+          "jitter_ms": 3.8,
+          "speed_mbps": 10.35,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.989,
+          "history": 0.998,
           "codec": "h264",
           "reasons": []
         },
@@ -410,107 +292,31 @@
           "name": "CCTV-5",
           "group": "央视",
           "url": "http://8.138.7.223/so/tool/live/20261201111447_00003.m3u8",
-          "score": 73.27,
+          "score": 71.36,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 438.7,
-          "jitter_ms": 6.9,
-          "speed_mbps": 1.42,
+          "latency_ms": 485.8,
+          "jitter_ms": 3.2,
+          "speed_mbps": 0.46,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.755,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "CCTV-6",
-      "group": "央视",
-      "streams": [
-        {
-          "name": "CCTV-6",
-          "group": "央视",
-          "url": "http://114.241.110.52:85/tsfile/live/6/1006_1.m3u8?key=txiptv",
-          "score": 76.5,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 425.2,
-          "jitter_ms": 0.7,
-          "speed_mbps": 1.65,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.993,
+          "history": 0.829,
           "codec": "h264",
           "reasons": []
         },
         {
-          "name": "CCTV-6",
+          "name": "CCTV-5",
           "group": "央视",
-          "url": "http://8.138.7.223/so/tool/live/20261201111447_00005.m3u8",
-          "score": 75.78,
+          "url": "http://222.223.41.27:8888/hls/5/index.m3u8",
+          "score": 51.82,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 427.1,
-          "jitter_ms": 0.4,
-          "speed_mbps": 1.36,
+          "latency_ms": 1623.2,
+          "jitter_ms": 974.8,
+          "speed_mbps": 1.2,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.993,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "CCTV-7",
-      "group": "央视",
-      "streams": [
-        {
-          "name": "CCTV-7",
-          "group": "央视",
-          "url": "http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8",
-          "score": 74.5,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 430.1,
-          "jitter_ms": 2.5,
-          "speed_mbps": 0.89,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.993,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-7",
-          "group": "央视",
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
-          "score": 74.06,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 477.5,
-          "jitter_ms": 5.9,
-          "speed_mbps": 1.3,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.888,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-7",
-          "group": "央视",
-          "url": "http://114.241.110.52:85/tsfile/live/7/1007_1.m3u8?key=txiptv",
-          "score": 73.87,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 475.1,
-          "jitter_ms": 38.5,
-          "speed_mbps": 1.5,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.916,
+          "history": 0.992,
           "codec": "h264",
           "reasons": []
         }
@@ -524,47 +330,15 @@
           "name": "CCTV-8",
           "group": "央视",
           "url": "http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8",
-          "score": 75.56,
+          "score": 73.48,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 437.3,
-          "jitter_ms": 9.3,
-          "speed_mbps": 1.41,
+          "latency_ms": 478.6,
+          "jitter_ms": 2.7,
+          "speed_mbps": 0.61,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.993,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-8",
-          "group": "央视",
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-          "score": 70.36,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 485.8,
-          "jitter_ms": 36.8,
-          "speed_mbps": 1.13,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.662,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "CCTV-8",
-          "group": "央视",
-          "url": "http://45.192.97.170:8880/play/265874.m3u8",
-          "score": 65.62,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 961.0,
-          "jitter_ms": 60.1,
-          "speed_mbps": 1.28,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.558,
+          "history": 0.995,
           "codec": "h264",
           "reasons": []
         }
@@ -577,82 +351,48 @@
         {
           "name": "CCTV-9",
           "group": "央视",
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
-          "score": 74.11,
+          "url": "http://107.150.60.122/live/cctv9hd.m3u8",
+          "score": 93.21,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 499.1,
-          "jitter_ms": 32.8,
-          "speed_mbps": 1.4,
+          "latency_ms": 132.6,
+          "jitter_ms": 4.8,
+          "speed_mbps": 10.27,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.965,
+          "history": 0.88,
           "codec": "h264",
           "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "Astro AEC",
-      "group": "港澳台",
-      "streams": [
+        },
         {
-          "name": "Astro AEC",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25968.ts",
-          "score": 56.96,
+          "name": "CCTV-9",
+          "group": "央视",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub",
+          "score": 92.97,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 2218.7,
-          "jitter_ms": 162.0,
-          "speed_mbps": 1.07,
+          "latency_ms": 184.2,
+          "jitter_ms": 0.3,
+          "speed_mbps": 10.37,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.951,
+          "history": 0.88,
           "codec": "h264",
           "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "Astro AOD",
-      "group": "港澳台",
-      "streams": [
+        },
         {
-          "name": "Astro AOD",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/912839.ts",
-          "score": 64.73,
+          "name": "CCTV-9",
+          "group": "央视",
+          "url": "http://8.138.7.223/so/tool/live/20261201111447_00008.m3u8",
+          "score": 68.72,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 1817.7,
-          "jitter_ms": 20.9,
-          "speed_mbps": 1.19,
+          "latency_ms": 491.9,
+          "jitter_ms": 2.8,
+          "speed_mbps": 0.61,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "Astro欢喜台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "Astro欢喜台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25973.ts",
-          "score": 60.42,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2210.6,
-          "jitter_ms": 49.0,
-          "speed_mbps": 1.07,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
+          "history": 0.528,
           "codec": "h264",
           "reasons": []
         }
@@ -666,12 +406,12 @@
           "name": "CATCHPLAY电影台",
           "group": "港澳台",
           "url": "http://167.88.62.43:64003/0.ts",
-          "score": 93.51,
+          "score": 89.01,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 277.6,
-          "jitter_ms": 0.1,
-          "speed_mbps": 9.94,
+          "latency_ms": 296.2,
+          "jitter_ms": 19.8,
+          "speed_mbps": 6.49,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
@@ -688,257 +428,15 @@
           "name": "CGNTV Chinese",
           "group": "港澳台",
           "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
-          "score": 77.66,
+          "score": 81.33,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 235.8,
-          "jitter_ms": 2.6,
-          "speed_mbps": 1.57,
+          "latency_ms": 459.4,
+          "jitter_ms": 195.1,
+          "speed_mbps": 5.98,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "CHANNEL 5",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "CHANNEL 5",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25833.ts",
-          "score": 61.1,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2278.0,
-          "jitter_ms": 11.7,
-          "speed_mbps": 1.08,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "CHANNEL 8",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "CHANNEL 8",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25834.ts",
-          "score": 64.38,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1875.3,
-          "jitter_ms": 11.7,
-          "speed_mbps": 1.11,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "CHANNEL U",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "CHANNEL U",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25835.ts",
-          "score": 64.4,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1854.2,
-          "jitter_ms": 12.6,
-          "speed_mbps": 1.21,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "CNA",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "CNA",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25837.ts",
-          "score": 62.3,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2082.7,
-          "jitter_ms": 27.4,
-          "speed_mbps": 1.2,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "EYE-旅游",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "EYE-旅游",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1003303.ts",
-          "score": 53.88,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2250.9,
-          "jitter_ms": 182.7,
-          "speed_mbps": 0.99,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.747,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "HOY 76",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "HOY 76",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1029311.ts",
-          "score": 62.76,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1922.8,
-          "jitter_ms": 48.9,
-          "speed_mbps": 1.18,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "HOY 77",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "HOY 77",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492391.ts",
-          "score": 64.14,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1879.7,
-          "jitter_ms": 15.8,
-          "speed_mbps": 1.21,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "HOY 78",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "HOY 78",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492403.ts",
-          "score": 63.94,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1837.3,
-          "jitter_ms": 29.9,
-          "speed_mbps": 1.18,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "Now新闻台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "Now新闻台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1013765.ts",
-          "score": 61.44,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1961.9,
-          "jitter_ms": 87.1,
-          "speed_mbps": 1.22,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "Now直播台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "Now直播台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1013763.ts",
-          "score": 62.28,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1911.2,
-          "jitter_ms": 66.3,
-          "speed_mbps": 1.17,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "Now财经台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "Now财经台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1013766.ts",
-          "score": 60.14,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2011.2,
-          "jitter_ms": 114.0,
-          "speed_mbps": 1.17,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
           "codec": "h264",
           "reasons": []
         }
@@ -952,31 +450,15 @@
           "name": "TVB Plus",
           "group": "港澳台",
           "url": "http://167.88.62.43:64012/0.ts",
-          "score": 92.93,
+          "score": 93.48,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 292.1,
-          "jitter_ms": 16.0,
-          "speed_mbps": 9.31,
+          "latency_ms": 268.8,
+          "jitter_ms": 3.3,
+          "speed_mbps": 8.94,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
-          "codec": "h264",
-          "reasons": []
-        },
-        {
-          "name": "TVB Plus",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/910934.ts",
-          "score": 62.21,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1985.5,
-          "jitter_ms": 54.4,
-          "speed_mbps": 1.21,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
           "codec": "h264",
           "reasons": []
         }
@@ -990,367 +472,15 @@
           "name": "TVBS Asia",
           "group": "港澳台",
           "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
-          "score": 83.23,
+          "score": 88.74,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 147.2,
-          "jitter_ms": 19.8,
-          "speed_mbps": 3.75,
+          "latency_ms": 122.9,
+          "jitter_ms": 1.9,
+          "speed_mbps": 5.67,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "TVBS亚洲",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "TVBS亚洲",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25986.ts",
-          "score": 61.91,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2245.9,
-          "jitter_ms": 1.9,
-          "speed_mbps": 1.06,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "TVBS新闻台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "TVBS新闻台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/870536.ts",
-          "score": 62.32,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1890.3,
-          "jitter_ms": 64.5,
-          "speed_mbps": 1.2,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.926,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "TVBS欢乐台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "TVBS欢乐台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918585.ts",
-          "score": 63.58,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1924.2,
-          "jitter_ms": 23.8,
-          "speed_mbps": 1.21,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "TVB娱乐新闻台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "TVB娱乐新闻台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918425.ts",
-          "score": 62.36,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1957.7,
-          "jitter_ms": 56.6,
-          "speed_mbps": 1.22,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "TVB星河",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "TVB星河",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25977.ts",
-          "score": 55.86,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 3052.4,
-          "jitter_ms": 8.4,
-          "speed_mbps": 1.02,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "ViuTV",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "ViuTV",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/870528.ts",
-          "score": 64.21,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1865.5,
-          "jitter_ms": 18.8,
-          "speed_mbps": 1.24,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "ViuTV 6",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "ViuTV 6",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/877042.ts",
-          "score": 62.83,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1909.5,
-          "jitter_ms": 54.0,
-          "speed_mbps": 1.23,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "三立iNEWS",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "三立iNEWS",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515184.ts",
-          "score": 62.72,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1799.0,
-          "jitter_ms": 7.0,
-          "speed_mbps": 1.2,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.729,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "三立新闻",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "三立新闻",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515185.ts",
-          "score": 59.22,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1985.6,
-          "jitter_ms": 86.9,
-          "speed_mbps": 1.29,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.729,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "三立综合台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "三立综合台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/877054.ts",
-          "score": 62.63,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1798.6,
-          "jitter_ms": 9.7,
-          "speed_mbps": 1.2,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.729,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "三立都会台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "三立都会台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1003300.ts",
-          "score": 63.72,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1853.6,
-          "jitter_ms": 21.3,
-          "speed_mbps": 1.24,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.9,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "东森财经新闻",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "东森财经新闻",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515196.ts",
-          "score": 62.77,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1850.6,
-          "jitter_ms": 54.6,
-          "speed_mbps": 1.15,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.926,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "东森超视34.5",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "东森超视34.5",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/877045.ts",
-          "score": 61.61,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1994.2,
-          "jitter_ms": 82.7,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "中天亚洲台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "中天亚洲台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/877046.ts",
-          "score": 65.0,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1809.0,
-          "jitter_ms": 5.7,
-          "speed_mbps": 1.24,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "中视",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "中视",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515019.ts",
-          "score": 62.51,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1855.0,
-          "jitter_ms": 81.0,
-          "speed_mbps": 1.23,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.961,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "中视新闻",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "中视新闻",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515206.ts",
-          "score": 59.27,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1951.4,
-          "jitter_ms": 150.8,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.926,
           "codec": "h264",
           "reasons": []
         }
@@ -1364,12 +494,12 @@
           "name": "中视箐采",
           "group": "港澳台",
           "url": "http://167.88.62.43:64009/0.ts",
-          "score": 93.4,
+          "score": 93.15,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 280.9,
-          "jitter_ms": 3.0,
-          "speed_mbps": 9.51,
+          "latency_ms": 289.4,
+          "jitter_ms": 9.6,
+          "speed_mbps": 8.65,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
@@ -1386,566 +516,16 @@
           "name": "中视经典",
           "group": "港澳台",
           "url": "http://167.88.62.43:64008/0.ts",
-          "score": 92.56,
+          "score": 93.28,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 305.6,
-          "jitter_ms": 19.3,
-          "speed_mbps": 9.89,
+          "latency_ms": 281.0,
+          "jitter_ms": 3.0,
+          "speed_mbps": 9.82,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.982,
+          "history": 0.988,
           "codec": "hevc",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "八大精采台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "八大精采台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/995280.ts",
-          "score": 62.7,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1943.0,
-          "jitter_ms": 36.5,
-          "speed_mbps": 1.17,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.926,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "公视戏剧",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "公视戏剧",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515023.ts",
-          "score": 64.78,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1800.3,
-          "jitter_ms": 1.5,
-          "speed_mbps": 1.17,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.926,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "凤凰中文",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "凤凰中文",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492398.ts",
-          "score": 64.3,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1876.7,
-          "jitter_ms": 9.2,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "凤凰资讯",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "凤凰资讯",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492399.ts",
-          "score": 62.06,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1956.3,
-          "jitter_ms": 65.7,
-          "speed_mbps": 1.2,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "千禧经典台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "千禧经典台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25979.ts",
-          "score": 59.85,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2206.1,
-          "jitter_ms": 69.0,
-          "speed_mbps": 1.07,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "华视",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "华视",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515017.ts",
-          "score": 64.44,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1768.6,
-          "jitter_ms": 47.3,
-          "speed_mbps": 1.25,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "台视",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "台视",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515021.ts",
-          "score": 62.12,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2007.7,
-          "jitter_ms": 47.5,
-          "speed_mbps": 1.25,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.926,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "台视新闻",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "台视新闻",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515200.ts",
-          "score": 64.36,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1870.2,
-          "jitter_ms": 28.2,
-          "speed_mbps": 1.28,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "天映频道",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "天映频道",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/910937.ts",
-          "score": 63.89,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1883.6,
-          "jitter_ms": 16.1,
-          "speed_mbps": 1.13,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "客家电视台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "客家电视台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/877052.ts",
-          "score": 64.6,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1818.9,
-          "jitter_ms": 13.2,
-          "speed_mbps": 1.15,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.961,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "寰宇新闻台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "寰宇新闻台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/857803.ts",
-          "score": 65.05,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1806.2,
-          "jitter_ms": 12.2,
-          "speed_mbps": 1.18,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "寰宇新闻台湾台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "寰宇新闻台湾台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1003301.ts",
-          "score": 63.24,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1920.4,
-          "jitter_ms": 45.1,
-          "speed_mbps": 1.18,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "无线千禧经典台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "无线千禧经典台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/945569.ts",
-          "score": 64.93,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1846.1,
-          "jitter_ms": 6.8,
-          "speed_mbps": 1.18,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "无线星河台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "无线星河台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492384.ts",
-          "score": 62.9,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1932.3,
-          "jitter_ms": 42.5,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.951,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "明珠台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "明珠台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492386.ts",
-          "score": 63.21,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2117.3,
-          "jitter_ms": 2.2,
-          "speed_mbps": 1.22,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "民视",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "民视",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515015.ts",
-          "score": 59.68,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1988.6,
-          "jitter_ms": 152.8,
-          "speed_mbps": 1.24,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "民视台湾台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "民视台湾台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918589.ts",
-          "score": 63.36,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1779.3,
-          "jitter_ms": 80.4,
-          "speed_mbps": 1.25,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "民视戏剧台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "民视戏剧台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918591.ts",
-          "score": 62.32,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1864.8,
-          "jitter_ms": 87.0,
-          "speed_mbps": 1.16,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "民视新闻台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "民视新闻台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515192.ts",
-          "score": 63.78,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1843.4,
-          "jitter_ms": 39.8,
-          "speed_mbps": 1.11,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "民视旅游台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "民视旅游台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918592.ts",
-          "score": 65.3,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1808.5,
-          "jitter_ms": 5.5,
-          "speed_mbps": 1.21,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "民视综艺台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "民视综艺台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918590.ts",
-          "score": 59.22,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1918.8,
-          "jitter_ms": 113.3,
-          "speed_mbps": 1.23,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.776,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "港台电视31",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "港台电视31",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492401.ts",
-          "score": 62.3,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1902.1,
-          "jitter_ms": 79.8,
-          "speed_mbps": 1.17,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "港台电视32",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "港台电视32",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492402.ts",
-          "score": 60.14,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1970.8,
-          "jitter_ms": 135.3,
-          "speed_mbps": 1.17,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "爱奇艺",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "爱奇艺",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/25961.ts",
-          "score": 61.3,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2153.3,
-          "jitter_ms": 44.0,
-          "speed_mbps": 1.05,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "猪哥亮歌厅秀",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "猪哥亮歌厅秀",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918599.ts",
-          "score": 61.99,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2131.2,
-          "jitter_ms": 30.3,
-          "speed_mbps": 1.21,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.961,
-          "codec": "h264",
           "reasons": []
         }
       ]
@@ -1958,258 +538,16 @@
           "name": "美食星球",
           "group": "港澳台",
           "url": "http://167.88.62.43:64017/0.ts",
-          "score": 93.31,
+          "score": 93.26,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 284.6,
-          "jitter_ms": 5.3,
-          "speed_mbps": 9.07,
+          "latency_ms": 280.9,
+          "jitter_ms": 7.8,
+          "speed_mbps": 9.56,
           "success_rate": 1.0,
           "rounds": "2/2",
           "history": 1.0,
           "codec": "hevc",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "翡翠台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "翡翠台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/492383.ts",
-          "score": 63.74,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1901.3,
-          "jitter_ms": 32.9,
-          "speed_mbps": 1.18,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "采昌影剧",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "采昌影剧",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/870545.ts",
-          "score": 64.14,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1766.3,
-          "jitter_ms": 36.4,
-          "speed_mbps": 1.09,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.961,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天国际",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天国际",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515025.ts",
-          "score": 63.24,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1862.2,
-          "jitter_ms": 61.9,
-          "speed_mbps": 1.22,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天戏剧",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天戏剧",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918600.ts",
-          "score": 62.2,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1930.7,
-          "jitter_ms": 78.2,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天日本",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天日本",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918597.ts",
-          "score": 61.66,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1942.3,
-          "jitter_ms": 91.1,
-          "speed_mbps": 1.26,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.961,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天映画",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天映画",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/900862.ts",
-          "score": 65.21,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1801.8,
-          "jitter_ms": 8.2,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天欢乐",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天欢乐",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/995286.ts",
-          "score": 58.31,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1907.5,
-          "jitter_ms": 93.0,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.626,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天综合",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天综合",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918598.ts",
-          "score": 56.95,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1892.2,
-          "jitter_ms": 196.1,
-          "speed_mbps": 1.23,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.779,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天育乐",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天育乐",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918595.ts",
-          "score": 59.14,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2006.8,
-          "jitter_ms": 108.2,
-          "speed_mbps": 1.28,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.804,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖天资讯",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖天资讯",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918596.ts",
-          "score": 60.98,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1801.3,
-          "jitter_ms": 29.8,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.626,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "靖洋戏剧",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "靖洋戏剧",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/900861.ts",
-          "score": 61.55,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1811.8,
-          "jitter_ms": 5.5,
-          "speed_mbps": 1.06,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.651,
-          "codec": "h264",
           "reasons": []
         }
       ]
@@ -2222,186 +560,16 @@
           "name": "非凡新闻",
           "group": "港澳台",
           "url": "http://167.88.62.43:64018/0.ts",
-          "score": 93.31,
+          "score": 92.95,
           "resolution": "1920x1080",
           "resolution_source": "ffprobe",
-          "latency_ms": 279.5,
-          "jitter_ms": 0.7,
-          "speed_mbps": 9.71,
+          "latency_ms": 283.7,
+          "jitter_ms": 13.4,
+          "speed_mbps": 9.88,
           "success_rate": 1.0,
           "rounds": "2/2",
-          "history": 0.983,
+          "history": 0.988,
           "codec": "hevc",
-          "reasons": []
-        },
-        {
-          "name": "非凡新闻",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515205.ts",
-          "score": 63.7,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1902.3,
-          "jitter_ms": 37.0,
-          "speed_mbps": 1.22,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "韩国娱乐台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "韩国娱乐台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/948090.ts",
-          "score": 55.12,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2040.9,
-          "jitter_ms": 136.2,
-          "speed_mbps": 1.26,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.514,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "黄金翡翠台",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "黄金翡翠台",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/910935.ts",
-          "score": 59.89,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 2001.1,
-          "jitter_ms": 136.8,
-          "speed_mbps": 1.17,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.986,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "龙华偶像",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "龙华偶像",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1029149.ts",
-          "score": 60.28,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1800.2,
-          "jitter_ms": 24.9,
-          "speed_mbps": 1.2,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.539,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "龙华戏剧",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "龙华戏剧",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/515083.ts",
-          "score": 60.02,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1787.0,
-          "jitter_ms": 30.1,
-          "speed_mbps": 1.12,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.539,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "龙华日韩",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "龙华日韩",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/948087.ts",
-          "score": 60.96,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1831.9,
-          "jitter_ms": 46.8,
-          "speed_mbps": 1.23,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.686,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "龙华电影",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "龙华电影",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/918602.ts",
-          "score": 60.45,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1811.0,
-          "jitter_ms": 5.4,
-          "speed_mbps": 1.2,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.504,
-          "codec": "h264",
-          "reasons": []
-        }
-      ]
-    },
-    {
-      "name": "龙华经典",
-      "group": "港澳台",
-      "streams": [
-        {
-          "name": "龙华经典",
-          "group": "港澳台",
-          "url": "http://ktpremium.world:2095/live/80996723/20332/1029148.ts",
-          "score": 58.19,
-          "resolution": "1920x1080",
-          "resolution_source": "ffprobe",
-          "latency_ms": 1854.3,
-          "jitter_ms": 68.8,
-          "speed_mbps": 1.19,
-          "success_rate": 1.0,
-          "rounds": "2/2",
-          "history": 0.504,
-          "codec": "h264",
           "reasons": []
         }
       ]
